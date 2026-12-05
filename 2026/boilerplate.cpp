@@ -3,6 +3,8 @@
 #include <map>
 #include <vector>
 #include <algorithm>
+#include <string>
+#include <array>
 
 
 int main(int argc, char *argv[]) {
